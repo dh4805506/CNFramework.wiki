@@ -1,5 +1,5 @@
 ## 开始
-* [控件](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [控件](https://github.com/dh4805506/CNFramework/wiki)
     * [UIButton](https://github.com/dh4805506/CNFramework/wiki/UIButton)
     * [UILabel](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [UIImageView](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
